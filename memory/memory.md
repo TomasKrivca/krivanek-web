@@ -2,12 +2,12 @@
 
 Co se skutečně stalo, aktuální stav a proč. Formátová pravidla: viz `pravidla.md`.
 
-### 2026-12-01 — Nasazení fotek přes Vercel CLI (repo přešlo na TomasKrivca)
+### 2026-12-01 — Nasazení jde výhradně přes git do repa klienta
 
-- **Co:** Commit `563df02` pushnut do `main`, ale Vercel ho automaticky nenasadil: GitHub repo `krivanek-web` mezitím přešlo pod účet `TomasKrivca` a Vercel projekt je stále napojený na `sobotkakrystof5-png/krivanek-web`. Nasazeno ručně `vercel deploy --prod` z lokální složky (projekt propojen `vercel link`, `.vercel` přidán do `.gitignore`).
-- **Dopad:** Další pushe do `main` se nenasadí automaticky, dokud se Git integrace ve Vercelu nepřepojí na nové repo (nebo se nasazuje ručně CLI). Doména atelierkrivanek.cz stále není napojená.
-- **Ověřeno:** na https://krivanek-web.vercel.app vrací nové fotky 200 a Galerie ukazuje 35 / 17 / 9 / 10 / 9 fotografií.
-- **Soubory:** `.gitignore`, `memory/memory.md`
+- **Co:** Repo `krivanek-web` patří klientovi (`TomasKrivca/krivanek-web`), stejně jako u Eternitu (`mvarchy`). Web klienta se nasazuje pushem do `main` v jeho repu; změny z `563df02` a `51f50c0` tam jsou. Náš vlastní Vercel projekt `krivanek-web` (tým sobotkakrystof5-png) je jen naše kopie navázaná na staré repo, automaticky se z nového nenasazuje a nerozhoduje.
+- **Proč:** uživatel upřesnil, že se má nasazovat přes git, nikoli CLI, a že klient má přístup i účet u sebe. Dřívější úvaha o „přepojení Vercelu“ byla chybná.
+- **Dopad:** Nenasazovat přes `vercel deploy`. Živou verzi u klienta z naší strany ověřit nejde, dokud není známa jeho URL. Jednorázový CLI deploy 2026-12-01 šel jen na naši kopii https://krivanek-web.vercel.app. `.vercel` je v `.gitignore`.
+- **Soubory:** `memory/memory.md`
 
 ### 2026-12-01 — Dalších 10 fotek do Galerie (složka „foto k doplnění“)
 
