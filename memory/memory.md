@@ -2,6 +2,13 @@
 
 Co se skutečně stalo, aktuální stav a proč. Formátová pravidla: viz `pravidla.md`.
 
+### 2026-12-01 — Dalších 10 fotek do Galerie (složka „foto k doplnění“)
+
+- **Co:** Přidáno 10 fotek: Rodinné domy +3 (Michalovice, dva záběry domu s terasami), Průmyslové a administrativní stavby +2 (obchodní/administrativní budova, provozní budova s kancelářemi), Rekonstrukce +5 (veřejná budova: hala, schodiště, čekárna; bytový dům: uliční a dvorní průčelí). WebP 1920 px (q80), počty na `/galerie/` upraveny na 35 / 17 / 9.
+- **Proč:** na pokyn uživatele, fotky dodány ve stažené složce.
+- **Dopad:** Popisky jsou obecné (bez názvů obcí kromě Michalovic, které stojí v názvu souboru); města a investory u ostatních nikdo nepotvrdil. Fotka `rekonstr.2` měla EXIF orientaci „na výšku“, při převodu otočena ručně. Nové fotky zatím nejsou na Domů ani v `/co-navrhuji/`, jen v podstránkách Galerie.
+- **Soubory:** `assets/img/galerie/{rodinne-domy,prumyslove-a-administrativni-stavby,rekonstrukce}/`, `galerie/*/index.html`, `galerie/index.html`
+
 ### 2026-11-25 — Push a nasazení korektur na Vercel
 - **Co:** Commit `ace22c9` (vedoucí ateliéru, otočená img-4632, sloučené skupiny v Galerii rodinných domů) pushnut do `main`; Vercel ho automaticky nasadil na https://krivanek-web.vercel.app.
 - **Proč:** na pokyn uživatele.
