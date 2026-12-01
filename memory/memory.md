@@ -2,6 +2,13 @@
 
 Co se skutečně stalo, aktuální stav a proč. Formátová pravidla: viz `pravidla.md`.
 
+### 2026-12-01 — Nasazení fotek přes Vercel CLI (repo přešlo na TomasKrivca)
+
+- **Co:** Commit `563df02` pushnut do `main`, ale Vercel ho automaticky nenasadil: GitHub repo `krivanek-web` mezitím přešlo pod účet `TomasKrivca` a Vercel projekt je stále napojený na `sobotkakrystof5-png/krivanek-web`. Nasazeno ručně `vercel deploy --prod` z lokální složky (projekt propojen `vercel link`, `.vercel` přidán do `.gitignore`).
+- **Dopad:** Další pushe do `main` se nenasadí automaticky, dokud se Git integrace ve Vercelu nepřepojí na nové repo (nebo se nasazuje ručně CLI). Doména atelierkrivanek.cz stále není napojená.
+- **Ověřeno:** na https://krivanek-web.vercel.app vrací nové fotky 200 a Galerie ukazuje 35 / 17 / 9 / 10 / 9 fotografií.
+- **Soubory:** `.gitignore`, `memory/memory.md`
+
 ### 2026-12-01 — Dalších 10 fotek do Galerie (složka „foto k doplnění“)
 
 - **Co:** Přidáno 10 fotek: Rodinné domy +3 (Michalovice, dva záběry domu s terasami), Průmyslové a administrativní stavby +2 (obchodní/administrativní budova, provozní budova s kancelářemi), Rekonstrukce +5 (veřejná budova: hala, schodiště, čekárna; bytový dům: uliční a dvorní průčelí). WebP 1920 px (q80), počty na `/galerie/` upraveny na 35 / 17 / 9.
