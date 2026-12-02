@@ -2,6 +2,13 @@
 
 Co se skutečně stalo, aktuální stav a proč. Formátová pravidla: viz `pravidla.md`.
 
+### 2026-12-02 — Technický výkres v sekci Postup na stránce Proces
+
+- **Co:** Placeholder vedle sedmi kroků na `/proces/` nahrazen technickým výkresem a 3D modelem půdorysu (`assets/img/proces/technicky-vykres-3d.webp`, rozklikávací). Zdroj: `~/Downloads/tech. foto web.webp`, ve skutečnosti jednostránkové PDF s obrázkem otočeným o 90°. Otočeno, oříznuto (pryč razítko s názvem projektu vpravo dole) a převedeno na WebP.
+- **Proč:** na pokyn uživatele; ve složce „foto k doplnění“ žádný náčrt nebyl, jen stavby.
+- **Dopad:** figure změněna z `ph--portrait` na `ph--wide`, protože zdroj je na šířku. Alt a popisek jsou obecné, název stavby neznáme.
+- **Soubory:** `proces/index.html`, `assets/img/proces/technicky-vykres-3d.webp`, `memory/memory.md`
+
 ### 2026-12-01 — Nasazení jde výhradně přes git do repa klienta
 
 - **Co:** Repo `krivanek-web` patří klientovi (`TomasKrivca/krivanek-web`), stejně jako u Eternitu (`mvarchy`). Web klienta se nasazuje pushem do `main` v jeho repu; změny z `563df02` a `51f50c0` tam jsou. Náš vlastní Vercel projekt `krivanek-web` (tým sobotkakrystof5-png) je jen naše kopie navázaná na staré repo, automaticky se z nového nenasazuje a nerozhoduje.
