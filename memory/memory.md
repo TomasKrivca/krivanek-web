@@ -2,6 +2,13 @@
 
 Co se skutečně stalo, aktuální stav a proč. Formátová pravidla: viz `pravidla.md`.
 
+### 2026-12-14 — Podpis tvůrce webu v patičce
+
+- **Co:** Do spodní lišty patičky (`.ftr__bar`) přidána třetí položka „Vyrobeno VIZEON“ s odkazem na https://vizeon.cz (nová karta, `rel="noopener"`). Na všech 16 stránkách s patičkou, 404 patičku nemá.
+- **Proč:** na pokyn uživatele (VIZEON je studio, které web dělá).
+- **Dopad:** bez nového CSS, odkaz přebírá styl `.ftr a`. Ověřeno v prohlížeči na Domů, konzole bez chyb.
+- **Soubory:** všech 16 `index.html` s patičkou, `memory/memory.md`
+
 ### 2026-12-02 — Technický výkres v sekci Postup na stránce Proces
 
 - **Co:** Placeholder vedle sedmi kroků na `/proces/` nahrazen technickým výkresem a 3D modelem půdorysu (`assets/img/proces/technicky-vykres-3d.webp`, rozklikávací). Zdroj: `~/Downloads/tech. foto web.webp`, ve skutečnosti jednostránkové PDF s obrázkem otočeným o 90°. Otočeno, oříznuto (pryč razítko s názvem projektu vpravo dole) a převedeno na WebP.
